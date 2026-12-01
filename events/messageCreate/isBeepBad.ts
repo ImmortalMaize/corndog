@@ -45,17 +45,17 @@ export default async function isBeepBad(message: Message): Promise<boolean> {
 
     tracer.info("New finished beep! Alright let's see...")
     
-    // if (tooLong) {
-    //     tracer.log("Message length is bad.")
-    //     await reply(message, "The character limit is 450 or under. Yours is " + message.cleanContent.length + "! > _<")
-    //     return true
-    // }
+    if (tooLong) {
+        tracer.log("Message length is bad.")
+        await reply(message, "The character limit is 450 or under. Yours is " + message.cleanContent.length + "! > _<")
+        return true
+    }
 
-    // if (linebreaks?.length >= 5 && !channelIsRecycledBeeps) {
-    //     tracer.log("Message line breaks are bad.")
-    //     await reply(message, "Too many line breaks! > _<")
-    //     return true
-    // }
+    if (linebreaks?.length >= 5 && !channelIsRecycledBeeps) {
+        tracer.log("Message line breaks are bad.")
+        await reply(message, "Too many line breaks! > _<")
+        return true
+    }
 
     if (!sauce) {
         tracer.log("No sauce = bad!")
