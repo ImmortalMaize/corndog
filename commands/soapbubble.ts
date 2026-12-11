@@ -1,5 +1,5 @@
 import { ReadableCommand } from "../classes";
-import { SlashCommandBuilder, ChatInputCommandInteraction, ComponentBuilder, MediaGalleryBuilder } from 'discord.js';
+import { SlashCommandBuilder, ChatInputCommandInteraction, MediaGalleryBuilder } from 'discord.js';
 
 export default new ReadableCommand(
     new SlashCommandBuilder()
