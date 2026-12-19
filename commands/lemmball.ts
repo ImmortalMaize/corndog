@@ -35,7 +35,6 @@ export default new ReadableCommand(
             ":eeheehee:",
             "No",
             "No, and stop asking me questions {user}.",
-            "No, fuck off :eeheehee:",
             ":true:",
             ":false:",
             "No clue",
@@ -45,7 +44,7 @@ export default new ReadableCommand(
             "No?",
             "What?",
             "Huh? {user} No memes in off-topic please Please stop",
-            "{user} The fuck type of question is that? No??",
+            "{user} The heck type of question is that? No??",
             "Ask someone else please Idk",
             "{user} look it up on google or something",
             "{user} I am going to ban you for asking that </3"
