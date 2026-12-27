@@ -28,7 +28,7 @@ export default async function isBeepBad(message: Message): Promise<boolean> {
     const urls = cleanContent.match(hasUrl)
     if (!urls) {
         tracer.log("No link = bad!")
-        await reply(message, "Where's the link?! > _< (Make sure it starts with https://)")
+        await reply(message, " Where's the link?! > _< (Make sure it starts with https://)")
         return true
     }
 
@@ -66,7 +66,7 @@ export default async function isBeepBad(message: Message): Promise<boolean> {
 
     if (!sauce) {
         tracer.log("No sauce = bad!")
-        await reply(message, " I ain't see no SAUCE???!!!? > _< (Please link to a whitelisted mod.)")
+        await reply(message, " I ain't see no SAUCE???!!! > _< (Please link to a whitelisted mod.)")
         return true
     }
 
