@@ -66,7 +66,7 @@ export default async function isBeepBad(message: Message): Promise<boolean> {
 
     if (!sauce) {
         tracer.log("No sauce = bad!")
-        await reply(message, " I ain't see no SAUCE???!!! > _< (Please link to a whitelisted mod.)")
+        await reply(message, " I ain't see no SAUCE???!!!? > _< (Please link to a whitelisted mod.)")
         return true
     }
 
